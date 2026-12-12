@@ -55,3 +55,22 @@ The application uses browser localStorage to save task information. The tasks re
 ## Learning Outcomes
 
 This project demonstrates CRUD operations, DOM manipulation, event delegation, JavaScript arrays, event handling, and local data persistence.
+
+
+## Live Demo
+
+**Live Application:** https://dharsini-vs047.github.io/javascript-todo-task3/
+
+**GitHub Repository:** https://github.com/DHARSINI-VS047/javascript-todo-task3
+
+## Screenshots
+
+### Main Application
+![TaskFlow Main Interface](screenshots/taskflow-main.png)
+
+### Task Management
+![TaskFlow Task Management](screenshots/taskflow-functionality.png)
+
+## Project Status
+
+Completed and deployed using GitHub Pages.
