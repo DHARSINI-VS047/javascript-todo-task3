@@ -66,10 +66,10 @@ This project demonstrates CRUD operations, DOM manipulation, event delegation, J
 ## Screenshots
 
 ### Main Application
-![TaskFlow Main Interface](screenshots/taskflow-main.png)
+![TaskFlow Main Interface](taskflow-main.png)
 
 ### Task Management
-![TaskFlow Task Management](screenshots/taskflow-functionality.png)
+![TaskFlow Task Management](taskflow-functionality.png)
 
 ## Project Status
 
